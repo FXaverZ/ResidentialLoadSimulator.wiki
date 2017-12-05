@@ -1,0 +1,7 @@
+Mit dem Zugriffstool steht ein MATLAB-Programm zur Verfügung, dass den Zugriff auf die einzelnen Datensätze der Profildatenbank ermöglicht. In diesem Kapitel soll die reine Bedienung des **D**atenbank für **L**ast und **E**inspeiseprofile – kurz DLE -Zugriffstools genauer erläutert werden.
+
+In Kapitel 6 wird in weiterer Folge auf die genaue Programmstruktur und weitere Details eingegangen, die die zukünftige Anpassung und Erweiterung des Tools erleichtern sollen.
+## Systemvoraussetzungen
+In der Abgabeversion des Tools ist eine funktionstüchtige MATLAB-Installation ab Version R2011b (7.13) notwendig, da das Tool rein in MATLAB programmiert ist und ausgeführt werden muss. Für das Zugriffstool sind ansonsten keine weiteren zusätzlichen Toolboxen notwendig.
+## Starten und Beenden des Tools
+Das Tool wird direkt aus MATLAB gestartet. Einzige Grundvoraussetzung ist, dass das aktive Verzeichnis („Current Directory“) in MATLAB auf jenen Ordner gesetzt ist, in dem sich die Datei Access_Tool.m befindet (Im Normalfall der Ordner „Zugriffstool“). Wurde der Ordner dem Suchpfad von MATLAB hinzugefügt, kann das Tool jederzeit in der Konsole mit dem Befehl Access_Tool gestartet werden. Nach dem Starten öffnet sich das GUI, dargestellt in Abbildung 14. Die weitere Bedienung wird in den folgenden Abschnitten eingehend erläutert.
